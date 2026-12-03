@@ -1,0 +1,9 @@
+name = "grovestudio-cors-proxy"
+main = "cloudflare-worker.ts"
+compatibility_date = "2026-12-01"
+
+[vars]
+# Restrict to your deployed GroveStudio origin in production, e.g.:
+# ALLOWED_ORIGIN = "https://grovestudio.pages.dev"
+# For local macOS development with `pnpm dev` or `pnpm preview`, use "*" or "http://localhost:5173".
+ALLOWED_ORIGIN = "*"

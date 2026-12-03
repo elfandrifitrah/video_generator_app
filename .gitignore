@@ -1,0 +1,10 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+coverage/
+.DS_Store
+.env*
+*.local
+public/ffmpeg/
+public/fonts/

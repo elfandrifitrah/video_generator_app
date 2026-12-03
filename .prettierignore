@@ -1,0 +1,9 @@
+dist/
+node_modules/
+pnpm-lock.yaml
+public/ffmpeg/
+public/fonts/
+public/coi-serviceworker.js
+playwright-report/
+test-results/
+coverage/
